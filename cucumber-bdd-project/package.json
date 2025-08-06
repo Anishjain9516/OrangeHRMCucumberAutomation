@@ -1,0 +1,15 @@
+{
+  "name": "cucumber-bdd-project",
+  "version": "1.0.0",
+  "description": "A project implementing Cucumber for behavior-driven development (BDD)",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "dependencies": {
+    "cucumber": "^7.0.0"
+  },
+  "devDependencies": {},
+  "author": "",
+  "license": "ISC"
+}
