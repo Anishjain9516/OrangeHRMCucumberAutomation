@@ -1,0 +1,17 @@
+Your TestRunner class is used to execute your Cucumber feature files with TestNG. Here’s how it works:
+
+@CucumberOptions:
+
+features: Path to your .feature files.
+glue: Package where your step definitions are located.
+plugin: Reporting plugins for pretty output, HTML, and JSON reports.
+monochrome: Makes console output more readable.
+
+Extends @AbstractTestNGCucumberTests:
+This base class integrates Cucumber with TestNG, allowing you to run Cucumber scenarios as TestNG tests.
+
+@DataProvider:
+The overridden scenarios() method enables parallel execution of scenarios if desired.
+
+How to use:
+Run this class as a TestNG test (right-click > Run, or use mvn test if configured). It will find and execute all scenarios in your specified feature files using the step definitions in your glue package. Reports will be generated in the target directory.
